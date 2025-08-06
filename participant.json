@@ -1,0 +1,9 @@
+{
+  "sip_number": "+18109579810",
+  "sip_trunk_id": "ST_iNAiA73tVS2U",
+  "sip_call_to": "+919421849484",
+  "room_name": "open-room",
+  "participant_identity": "sip-test",
+  "participant_name": "Test call participant",
+  "wait_until_answered": true
+}

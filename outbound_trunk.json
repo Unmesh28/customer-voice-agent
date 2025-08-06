@@ -1,0 +1,7 @@
+{
+  "name": "voiceagent-un.pstn.twilio.com",
+  "address": "YOUR_TRUNK_ADDRESS",
+  "numbers": ["+18109579810"],
+  "auth_username": "Unmesh",
+  "auth_password": "Unmesh@212807"
+}
